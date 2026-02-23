@@ -12,6 +12,8 @@ The combination of weather and aircraft profiles provides FSAirlines Flight Sche
 
 SOURCE FOR THE FIGURE: [Scheduler-vs-AirNavRadar.csv](https://github.com/user-attachments/files/25498573/Scheduler-vs-AirNavRadar.csv)
 
+Because this tool has far exceeded all my expectations that I had before start writing a single line of code both in terms of convenience and precision, I decided to create this repo and share its code in case someone else may find it useful too.
+
 > [!TIP]
 > If you would like to provide any kind of **feedback**, please do so in the following **post in the forum**, thanks:  
 > https://forum.fsairlines.net/viewtopic.php?t=10424
