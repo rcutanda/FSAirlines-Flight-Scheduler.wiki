@@ -14,6 +14,6 @@ Because this tool has far exceeded all my expectations that I had before start w
 > If you would like to provide any kind of **feedback**, please do so in the following **post in the forum**, thanks:  
 > https://forum.fsairlines.net/viewtopic.php?t=10424
 
-<img alt="Signed error vs great-circle distance" src="https://github.com/user-attachments/assets/4528099b-fbe3-47ff-8121-dfa4fb3c7998" />
-
 <img alt="FSA Flight Scheduler screenshot" src="https://github.com/user-attachments/assets/4a165481-861a-425d-875f-c6c23faf99df" />
+
+<img alt="Signed error vs great-circle distance" src="https://github.com/user-attachments/assets/4528099b-fbe3-47ff-8121-dfa4fb3c7998" />
