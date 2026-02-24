@@ -10,7 +10,19 @@ Because **FSA Flight Scheduler is designed to generate all-year-round valid sche
 
 FSA Flight Scheduler also includes a **ready-to-use list of common aircrafts with unique performance profiles** for each of the **main phases of flight** that includes **speed** (in TAS and MACH, depending on the altitude) and **rate of climb/descent**. All these profiles have been gathered from **[Eurocontrol Aircraft Performance Database](https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/default.aspx?)**, and FSA Flight Scheduler includes a dedicated section to **automatically download and install new profiles**. Of course, each profile can be edited or deleted. **Manual generation of profiles** is also possible when necessary by manually filling in as many as the available fields as possible.
 
-The combination of weather and aircraft profiles provides FSAirlines Flight Scheduler with a **decent level of accuracy in timings** when compared against the average time taken by real-life routes. Check [4. What to expect from FSA Flight Scheduler regarding accuracy](https://github.com/rcutanda/FSAirlines-Flight-Scheduler/wiki/4.-What-to-expect-from-FSA-Flight-Scheduler-regarding-accuracy) for more details regarding accuracy. 
+The combination of weather and aircraft profiles provides FSAirlines Flight Scheduler with a **decent level of accuracy in timings** when compared against the average time taken by real-life routes:
+
+****Mean error**** (scheduler − real): -1.0 min (near-zero overall bias).  
+****Mean absolute error**** (MAE): 10.2 min.  
+****Median absolute error:**** 7 min.  
+
+* 38% of routes within ±5 min  
+* 64% within ±10 min  
+* 77% within ±15 min  
+* 85% within ±20 min  
+* 96% within ±30 min  
+
+Check [4. What to expect from FSA Flight Scheduler regarding accuracy](https://github.com/rcutanda/FSAirlines-Flight-Scheduler/wiki/4.-What-to-expect-from-FSA-Flight-Scheduler-regarding-accuracy) for more details regarding accuracy. 
 
 Because this tool has far exceeded all my expectations that I had before start writing a single line of code (both in terms of convenience and precision), I decided to create this repository and share its code, in case someone else may find it useful too.
 
