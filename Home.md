@@ -10,7 +10,7 @@ The combination of weather and aircraft profiles provides FSAirlines Flight Sche
 
 <img alt="Signed error vs great-circle distance" src="https://github.com/user-attachments/assets/4528099b-fbe3-47ff-8121-dfa4fb3c7998" />
 
-SOURCE FOR THE FIGURE: [Scheduler-vs-AirNavRadar.csv](https://github.com/user-attachments/files/25498573/Scheduler-vs-AirNavRadar.csv)
+For more details about accuracy, check [4. What to expect from FSA Flight Scheduler regarding accuracy](https://github.com/rcutanda/FSAirlines-Flight-Scheduler/wiki/4.-What-to-expect-from-FSA-Flight-Scheduler-regarding-accuracy).
 
 Because this tool has far exceeded all my expectations that I had before start writing a single line of code (both in terms of convenience and precision), I decided to create this repository and share its code, in case someone else may find it useful too.
 
