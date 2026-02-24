@@ -1,3 +1,7 @@
+> [!TIP]
+> If you would like to provide any kind of **feedback**, please do so in the following **post in the forum**, thanks:  
+> https://forum.fsairlines.net/viewtopic.php?t=10424
+
 This script is meant to **facilitate the creation of flight plans  in [FSAirlines Virtual Airlines Management System](https://www.fsairlines.net/)** by automatically providing **"reasonable" random departure times within a range of local times** selected by the user. The duration of the flight is then calculated and, finally, **departure and arrival times are provided in UTC**, as required by FSA.
 
 There are **two modes** of scheduling available: **charter**, for single, individual, isolated flights, and **daily schedule**, where an airplane is meant to start early in the day and concatenate a series of flights until its end while respecting a minimal turnover time for refuelling, disembarking and boarding. 
@@ -9,10 +13,6 @@ FSA Flight Scheduler also includes a **ready-to-use list of common aircrafts wit
 The combination of weather and aircraft profiles provides FSAirlines Flight Scheduler with a **decent level of accuracy in timings** when compared against the average time taken by real-life routes. Check [4. What to expect from FSA Flight Scheduler regarding accuracy](https://github.com/rcutanda/FSAirlines-Flight-Scheduler/wiki/4.-What-to-expect-from-FSA-Flight-Scheduler-regarding-accuracy) for more details regarding accuracy. 
 
 Because this tool has far exceeded all my expectations that I had before start writing a single line of code (both in terms of convenience and precision), I decided to create this repository and share its code, in case someone else may find it useful too.
-
-> [!TIP]
-> If you would like to provide any kind of **feedback**, please do so in the following **post in the forum**, thanks:  
-> https://forum.fsairlines.net/viewtopic.php?t=10424
 
 <img alt="FSA Flight Scheduler screenshot" src="https://github.com/user-attachments/assets/4a165481-861a-425d-875f-c6c23faf99df" />
 
